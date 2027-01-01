@@ -1,0 +1,6 @@
+{
+  "name": "MotoVente Pro",
+  "description": "Application web de gestion et de vente de motos en HTML5, CSS3 et JavaScript ES6+ natif avec tableau de bord, CRUD complet, multilingue FR/AR/EN, mode sombre et mode hors ligne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

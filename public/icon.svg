@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="32" fill="#0b0b0d"/>
+  <!-- Speed slashes -->
+  <polygon points="14,132 58,132 50,144 6,144" fill="#e11d2e"/>
+  <polygon points="28,112 52,112 46,122 22,122" fill="#e11d2e" opacity="0.72"/>
+  <polygon points="150,48 182,48 176,58 144,58" fill="#e11d2e" opacity="0.8"/>
+  <!-- Slanted italic RR monogram -->
+  <g transform="skewX(-14) translate(28, 0)">
+    <!-- First R (white) -->
+    <path d="M40 52 H78 C95 52 103 60 103 74 C103 86 96 93 85 96 L101 136 H82 L68 98 H56 V136 H40 Z M56 66 V84 H75 C83 84 87 80 87 75 C87 70 83 66 75 66 Z" fill="#ffffff"/>
+    <!-- Second R (vivid red) -->
+    <path d="M108 52 H146 C163 52 171 60 171 74 C171 86 164 93 153 96 L169 136 H150 L136 98 H124 V136 H108 Z M124 66 V84 H143 C151 84 155 80 155 75 C155 70 151 66 143 66 Z" fill="#e11d2e"/>
+  </g>
+</svg>
